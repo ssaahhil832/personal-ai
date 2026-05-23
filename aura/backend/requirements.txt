@@ -1,0 +1,38 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+httpx==0.27.2
+python-multipart==0.0.12
+
+# AI / LLM
+# Ollama provider uses httpx (included above)
+# Uncomment for OpenAI:
+# openai==1.51.0
+
+# Voice
+# Speech-to-Text:
+# faster-whisper (CPU): faster-whisper==1.1.0
+# or whisper (fallback): openai-whisper==20240930
+# Audio capture: pyaudio==0.2.14
+# Text-to-Speech: pyttsx3==2.98
+
+# Automation
+pyautogui==0.9.54
+pygetwindow==0.0.9
+pyperclip==1.9.0
+# Browser automation:
+# playwright==1.48.0
+# Audio volume: pycaw==0.0.2 (requires comtypes)
+# Notifications: plyer==2.1.0
+
+# Memory / Vector
+# Uncomment for vector memory:
+# sentence-transformers==3.1.1
+# numpy==1.26.4
+
+# Windows-specific
+pywin32==306
+
+# Development
+python-dotenv==1.0.1

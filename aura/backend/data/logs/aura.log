@@ -1,0 +1,359 @@
+2026-05-16 12:10:51,786 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:16:38,115 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:18:45,611 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:18:48,864 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:18:48,876 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:20:03,312 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:20:03,767 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:20:03,774 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:20:03,876 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:20:03,877 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:20:03,877 | INFO     | aura:lifespan:30 | LLM Provider: none, Model: llama3
+2026-05-16 12:20:03,877 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:20:03,877 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:20:03,877 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:20:03,877 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:20:03,878 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:20:03,878 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:20:03,878 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:24:46,481 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:24:46,895 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:24:46,899 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:24:47,013 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:24:47,014 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:24:47,014 | INFO     | aura:lifespan:30 | LLM Provider: ollama, Model: llama3
+2026-05-16 12:24:47,976 | INFO     | aura:lifespan:38 | Ollama connected: http://127.0.0.1:11434
+2026-05-16 12:24:47,976 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:24:47,976 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:24:47,976 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:24:47,976 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:24:47,976 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:24:47,976 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:24:47,976 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:24:47,978 | INFO     | aura:lifespan:87 | AURA shutting down...
+2026-05-16 12:24:47,978 | INFO     | aura:stop_voice_loop:282 | Voice loop stopped
+2026-05-16 12:30:54,171 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:30:57,256 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:30:57,288 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:30:57,555 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:30:57,556 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:30:57,556 | INFO     | aura:lifespan:30 | LLM Provider: ollama, Model: llama3
+2026-05-16 12:30:59,323 | INFO     | aura:lifespan:38 | Ollama connected: http://127.0.0.1:11434
+2026-05-16 12:30:59,323 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:30:59,324 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:30:59,324 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:30:59,324 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:30:59,324 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:30:59,325 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:30:59,325 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:30:59,327 | INFO     | aura:lifespan:87 | AURA shutting down...
+2026-05-16 12:30:59,327 | INFO     | aura:stop_voice_loop:282 | Voice loop stopped
+2026-05-16 12:32:57,984 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:32:58,572 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:32:58,579 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:32:58,697 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:32:58,698 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:32:58,698 | INFO     | aura:lifespan:30 | LLM Provider: ollama, Model: llama3
+2026-05-16 12:32:59,476 | INFO     | aura:lifespan:38 | Ollama connected: http://127.0.0.1:11434
+2026-05-16 12:32:59,477 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:32:59,477 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:32:59,477 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:32:59,478 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:32:59,478 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:32:59,478 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:32:59,478 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:33:13,803 | INFO     | aura:process_text_command:55 | Processing command [b20138ea224547ca]: hiii
+2026-05-16 12:33:13,803 | INFO     | aura:resolve:42 | Resolving intent: hiii
+2026-05-16 12:33:13,804 | INFO     | aura:parse:69 | Parsing command: hiii
+2026-05-16 12:34:24,602 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:34:25,045 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:34:25,052 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:34:25,471 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:34:25,471 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:34:25,471 | INFO     | aura:lifespan:30 | LLM Provider: ollama, Model: llama3
+2026-05-16 12:34:25,935 | INFO     | aura:lifespan:38 | Ollama connected: http://127.0.0.1:11434
+2026-05-16 12:34:25,936 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:34:25,936 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:34:25,936 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:34:25,936 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:34:25,937 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:34:25,937 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:34:25,937 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:35:26,337 | INFO     | aura:connect:17 | WebSocket connected: 1593657366080
+2026-05-16 12:35:26,352 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1593657366080
+2026-05-16 12:35:26,409 | INFO     | aura:connect:17 | WebSocket connected: 1593657365600
+2026-05-16 12:35:35,126 | INFO     | aura:process_text_command:55 | Processing command [b29b3360c267443b]: hello
+2026-05-16 12:35:35,126 | INFO     | aura:resolve:42 | Resolving intent: hello
+2026-05-16 12:35:35,127 | INFO     | aura:parse:69 | Parsing command: hello
+2026-05-16 12:36:35,615 | ERROR    | aura:chat_completion:67 | Ollama request failed: 
+2026-05-16 12:36:36,480 | ERROR    | aura:_resolve_with_llm:92 | LLM intent resolution failed: 
+2026-05-16 12:36:38,045 | INFO     | aura:resolve:71 | Resolved intention: action=unknown, target=hello, risk=0.10
+2026-05-16 12:36:38,047 | INFO     | aura:create_plan:13 | Creating execution plan for command: b29b3360c267443b
+2026-05-16 12:36:38,052 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 12:36:41,422 | INFO     | aura:_execute_step:187 | Executing step: unknown_command target=hello
+2026-05-16 12:47:19,285 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:47:24,724 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:47:24,744 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:47:25,324 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:47:25,324 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:47:25,325 | INFO     | aura:lifespan:30 | LLM Provider: openai, Model: gpt-4o
+2026-05-16 12:47:25,855 | INFO     | aura:lifespan:46 | OpenAI provider initialized
+2026-05-16 12:47:25,855 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:47:25,855 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:47:25,855 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:47:25,856 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:47:25,856 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:47:25,856 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:47:25,856 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:47:31,217 | INFO     | aura:connect:17 | WebSocket connected: 2544095730224
+2026-05-16 12:49:33,712 | INFO     | aura:connect:17 | WebSocket connected: 2544095914048
+2026-05-16 12:49:58,800 | INFO     | aura:process_text_command:55 | Processing command [fd4154101cb34cfa]: hi
+2026-05-16 12:49:58,800 | INFO     | aura:resolve:42 | Resolving intent: hi
+2026-05-16 12:49:58,802 | INFO     | aura:parse:69 | Parsing command: hi
+2026-05-16 12:49:59,703 | ERROR    | aura:chat_completion:73 | OpenAI API error: 401 - {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************ACsA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+2026-05-16 12:49:59,703 | ERROR    | aura:_resolve_with_llm:92 | LLM intent resolution failed: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-05-16 12:49:59,705 | INFO     | aura:resolve:71 | Resolved intention: action=unknown, target=hi, risk=0.10
+2026-05-16 12:49:59,705 | INFO     | aura:create_plan:13 | Creating execution plan for command: fd4154101cb34cfa
+2026-05-16 12:49:59,706 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 12:49:59,743 | INFO     | aura:_execute_step:187 | Executing step: unknown_command target=hi
+2026-05-16 12:50:21,169 | INFO     | aura:process_text_command:55 | Processing command [62110ef107ca4ea5]: open cmd
+2026-05-16 12:50:21,169 | INFO     | aura:resolve:42 | Resolving intent: open cmd
+2026-05-16 12:50:21,170 | INFO     | aura:parse:69 | Parsing command: open cmd
+2026-05-16 12:50:21,171 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=terminal, risk=0.10
+2026-05-16 12:50:21,171 | INFO     | aura:create_plan:13 | Creating execution plan for command: 62110ef107ca4ea5
+2026-05-16 12:50:21,172 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 12:50:21,628 | INFO     | aura:_execute_step:187 | Executing step: open target=terminal
+2026-05-16 12:50:21,630 | INFO     | aura:launch_app:24 | Launching app: terminal
+2026-05-16 12:51:51,251 | INFO     | aura:disconnect:21 | WebSocket disconnected: 2544095914048
+2026-05-16 12:51:51,289 | INFO     | aura:connect:17 | WebSocket connected: 2544096405616
+2026-05-16 12:51:51,311 | INFO     | aura:disconnect:21 | WebSocket disconnected: 2544096405616
+2026-05-16 12:51:51,317 | INFO     | aura:connect:17 | WebSocket connected: 2544096396064
+2026-05-16 12:51:55,196 | INFO     | aura:connect:17 | WebSocket connected: 2544096280160
+2026-05-16 12:52:28,175 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 12:52:28,662 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:52:28,667 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:52:28,764 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 12:52:28,764 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 12:52:28,764 | INFO     | aura:lifespan:30 | LLM Provider: openai, Model: gpt-4o
+2026-05-16 12:52:29,238 | INFO     | aura:lifespan:46 | OpenAI provider initialized
+2026-05-16 12:52:29,239 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 12:52:29,239 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 12:52:29,239 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 12:52:29,239 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 12:52:29,239 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 12:52:29,239 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 12:52:29,239 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 12:52:29,750 | INFO     | aura:connect:17 | WebSocket connected: 1985492998944
+2026-05-16 12:53:54,974 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985492998944
+2026-05-16 12:53:55,539 | INFO     | aura:connect:17 | WebSocket connected: 1985493173264
+2026-05-16 12:53:55,549 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985493173264
+2026-05-16 12:53:55,612 | INFO     | aura:connect:17 | WebSocket connected: 1985493334496
+2026-05-16 12:53:57,407 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985493334496
+2026-05-16 12:53:57,499 | INFO     | aura:connect:17 | WebSocket connected: 1985493335888
+2026-05-16 12:53:57,535 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985493335888
+2026-05-16 12:53:57,540 | INFO     | aura:connect:17 | WebSocket connected: 1985493334976
+2026-05-16 12:54:06,387 | INFO     | aura:process_text_command:55 | Processing command [067f6b4eb515420e]: open whatsapp
+2026-05-16 12:54:06,388 | INFO     | aura:resolve:42 | Resolving intent: open whatsapp
+2026-05-16 12:54:06,388 | INFO     | aura:parse:69 | Parsing command: open whatsapp
+2026-05-16 12:54:06,392 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=whatsapp, risk=0.10
+2026-05-16 12:54:06,392 | INFO     | aura:create_plan:13 | Creating execution plan for command: 067f6b4eb515420e
+2026-05-16 12:54:06,393 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 12:54:06,449 | INFO     | aura:_execute_step:187 | Executing step: open target=whatsapp
+2026-05-16 12:54:06,451 | INFO     | aura:launch_app:24 | Launching app: whatsapp
+2026-05-16 12:54:36,486 | WARNING  | aura:_load_model:28 | faster-whisper not installed, falling back to whisper
+2026-05-16 12:54:37,019 | INFO     | aura:process_text_command:55 | Processing command [4f7d3a8cebf4400e]: voice command
+2026-05-16 12:54:37,019 | INFO     | aura:resolve:42 | Resolving intent: voice command
+2026-05-16 12:54:37,020 | INFO     | aura:parse:69 | Parsing command: voice command
+2026-05-16 12:54:38,120 | ERROR    | aura:chat_completion:73 | OpenAI API error: 401 - {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************ACsA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+2026-05-16 12:54:38,121 | ERROR    | aura:_resolve_with_llm:92 | LLM intent resolution failed: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-05-16 12:54:38,123 | INFO     | aura:resolve:71 | Resolved intention: action=unknown, target=voice command, risk=0.10
+2026-05-16 12:54:38,124 | INFO     | aura:create_plan:13 | Creating execution plan for command: 4f7d3a8cebf4400e
+2026-05-16 12:54:38,125 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 12:54:38,462 | INFO     | aura:_execute_step:187 | Executing step: unknown_command target=voice command
+2026-05-16 13:05:48,765 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985493334976
+2026-05-16 13:22:38,735 | INFO     | aura:connect:17 | WebSocket connected: 1985493725600
+2026-05-16 13:23:33,827 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985493725600
+2026-05-16 13:23:34,085 | INFO     | aura:connect:17 | WebSocket connected: 1985494680304
+2026-05-16 13:23:34,098 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1985494680304
+2026-05-16 13:23:34,109 | INFO     | aura:connect:17 | WebSocket connected: 1985493720608
+2026-05-16 13:23:43,013 | INFO     | aura:process_text_command:55 | Processing command [c3a6d5f49dbe4fce]: open google
+2026-05-16 13:23:43,013 | INFO     | aura:resolve:42 | Resolving intent: open google
+2026-05-16 13:23:43,013 | INFO     | aura:parse:69 | Parsing command: open google
+2026-05-16 13:23:43,013 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=google, risk=0.10
+2026-05-16 13:23:43,014 | INFO     | aura:create_plan:13 | Creating execution plan for command: c3a6d5f49dbe4fce
+2026-05-16 13:23:43,014 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 13:23:43,096 | INFO     | aura:_execute_step:187 | Executing step: open target=google
+2026-05-16 13:23:43,096 | INFO     | aura:launch_app:24 | Launching app: google
+2026-05-16 13:24:04,653 | WARNING  | aura:_load_model:28 | faster-whisper not installed, falling back to whisper
+2026-05-16 13:24:04,998 | INFO     | aura:process_text_command:55 | Processing command [348095a3b1044c9a]: voice command
+2026-05-16 13:24:04,999 | INFO     | aura:resolve:42 | Resolving intent: voice command
+2026-05-16 13:24:05,001 | INFO     | aura:parse:69 | Parsing command: voice command
+2026-05-16 13:24:05,696 | ERROR    | aura:chat_completion:73 | OpenAI API error: 401 - {
+  "error": {
+    "message": "Incorrect API key provided: sk-proj-********************************************************************************************************************************************************ACsA. You can find your API key at https://platform.openai.com/account/api-keys.",
+    "type": "invalid_request_error",
+    "code": "invalid_api_key",
+    "param": null
+  },
+  "status": 401
+}
+2026-05-16 13:24:05,697 | ERROR    | aura:_resolve_with_llm:92 | LLM intent resolution failed: Client error '401 Unauthorized' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401
+2026-05-16 13:24:05,697 | INFO     | aura:resolve:71 | Resolved intention: action=unknown, target=voice command, risk=0.10
+2026-05-16 13:24:05,697 | INFO     | aura:create_plan:13 | Creating execution plan for command: 348095a3b1044c9a
+2026-05-16 13:24:05,697 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 13:24:05,746 | INFO     | aura:_execute_step:187 | Executing step: unknown_command target=voice command
+2026-05-16 13:38:02,827 | INFO     | aura:parse:85 | Parsing command: open whatsapp and send message to sahil saying hi
+2026-05-16 13:38:03,187 | INFO     | aura:parse:85 | Parsing command: shutdown after 10 minutes
+2026-05-16 13:38:03,188 | INFO     | aura:parse:85 | Parsing command: open chrome and search ai news
+2026-05-16 13:38:25,980 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 13:38:29,476 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 13:38:29,496 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 13:38:29,882 | INFO     | aura:lifespan:28 | AURA v0.1.0 starting...
+2026-05-16 13:38:29,883 | INFO     | aura:lifespan:29 | Environment: development, Debug: False
+2026-05-16 13:38:29,883 | INFO     | aura:lifespan:30 | LLM Provider: openai, Model: gpt-4o
+2026-05-16 13:38:30,815 | INFO     | aura:lifespan:46 | OpenAI provider initialized
+2026-05-16 13:38:30,815 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 13:38:30,816 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 13:38:30,816 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 13:38:30,816 | INFO     | aura:lifespan:58 | STT service initialized
+2026-05-16 13:38:30,816 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 13:38:30,816 | INFO     | aura:lifespan:65 | TTS service initialized
+2026-05-16 13:38:30,816 | INFO     | aura:lifespan:83 | AURA ready on 127.0.0.1:8742
+2026-05-16 13:38:31,415 | INFO     | aura:connect:17 | WebSocket connected: 1651472611808
+2026-05-16 13:39:25,926 | INFO     | aura:disconnect:21 | WebSocket disconnected: 1651472611808
+2026-05-16 13:58:06,547 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 14:00:47,397 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 14:00:51,594 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:00:51,627 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:00:52,227 | INFO     | aura:lifespan:29 | AURA v0.1.0 starting...
+2026-05-16 14:00:52,230 | INFO     | aura:lifespan:30 | Environment: development, Debug: False
+2026-05-16 14:00:52,231 | INFO     | aura:lifespan:31 | LLM Provider: groq, Model: llama3-8b-8192
+2026-05-16 14:00:53,490 | INFO     | aura:lifespan:53 | Groq provider initialized (model: llama3-8b-8192)
+2026-05-16 14:00:53,492 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:00:53,493 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 14:00:53,494 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 14:00:53,495 | INFO     | aura:lifespan:65 | STT service initialized
+2026-05-16 14:00:53,497 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 14:00:53,498 | INFO     | aura:lifespan:72 | TTS service initialized
+2026-05-16 14:00:53,500 | INFO     | aura:lifespan:90 | AURA ready on 127.0.0.1:8742
+2026-05-16 14:02:15,075 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 14:02:15,649 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:02:15,655 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:02:15,762 | INFO     | aura:lifespan:29 | AURA v0.1.0 starting...
+2026-05-16 14:02:15,763 | INFO     | aura:lifespan:30 | Environment: development, Debug: False
+2026-05-16 14:02:15,763 | INFO     | aura:lifespan:31 | LLM Provider: groq, Model: llama3-8b-8192
+2026-05-16 14:02:16,087 | INFO     | aura:lifespan:53 | Groq provider initialized (model: llama3-8b-8192)
+2026-05-16 14:02:16,088 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 14:02:16,088 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 14:02:16,089 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 14:02:16,089 | INFO     | aura:lifespan:65 | STT service initialized
+2026-05-16 14:02:16,090 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 14:02:16,090 | INFO     | aura:lifespan:72 | TTS service initialized
+2026-05-16 14:02:16,090 | INFO     | aura:lifespan:90 | AURA ready on 127.0.0.1:8742
+2026-05-16 21:08:16,128 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 21:08:25,469 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:08:25,478 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:08:26,030 | INFO     | aura:lifespan:29 | AURA v0.1.0 starting...
+2026-05-16 21:08:26,032 | INFO     | aura:lifespan:30 | Environment: development, Debug: False
+2026-05-16 21:08:26,032 | INFO     | aura:lifespan:31 | LLM Provider: groq, Model: llama3-8b-8192
+2026-05-16 21:08:26,689 | INFO     | aura:lifespan:53 | Groq provider initialized (model: llama3-8b-8192)
+2026-05-16 21:08:26,690 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:08:26,690 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 21:08:26,690 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 21:08:26,691 | INFO     | aura:lifespan:65 | STT service initialized
+2026-05-16 21:08:26,691 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 21:08:26,691 | INFO     | aura:lifespan:72 | TTS service initialized
+2026-05-16 21:08:26,691 | INFO     | aura:lifespan:90 | AURA ready on 127.0.0.1:8742
+2026-05-16 21:10:53,112 | INFO     | aura:_init_db:36 | Initializing database at D:\PROJECTS\personal_ai\aura\backend\data\db\aura.db
+2026-05-16 21:10:53,728 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:10:53,734 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:10:53,840 | INFO     | aura:lifespan:29 | AURA v0.1.0 starting...
+2026-05-16 21:10:53,840 | INFO     | aura:lifespan:30 | Environment: development, Debug: False
+2026-05-16 21:10:53,841 | INFO     | aura:lifespan:31 | LLM Provider: groq, Model: llama3-8b-8192
+2026-05-16 21:10:54,166 | INFO     | aura:lifespan:53 | Groq provider initialized (model: llama3-8b-8192)
+2026-05-16 21:10:54,166 | INFO     | aura:__init__:13 | Memory manager initialized
+2026-05-16 21:10:54,167 | INFO     | aura:__init__:15 | Browser automation initialized (type=chromium)
+2026-05-16 21:10:54,167 | INFO     | aura:__init__:18 | STT service initialized (model=base, device=cpu)
+2026-05-16 21:10:54,167 | INFO     | aura:lifespan:65 | STT service initialized
+2026-05-16 21:10:54,167 | INFO     | aura:__init__:13 | TTS service initialized (engine=pyttsx3)
+2026-05-16 21:10:54,167 | INFO     | aura:lifespan:72 | TTS service initialized
+2026-05-16 21:10:54,167 | INFO     | aura:lifespan:90 | AURA ready on 127.0.0.1:8742
+2026-05-16 21:17:51,072 | INFO     | aura:_load_model:26 | Whisper model loaded successfully
+2026-05-16 21:17:51,073 | ERROR    | aura:transcribe:44 | Transcription failed: file does not start with RIFF id
+2026-05-16 21:17:51,081 | ERROR    | aura:transcribe:44 | Transcription failed: file does not start with RIFF id
+2026-05-16 21:17:51,085 | ERROR    | aura:transcribe:44 | Transcription failed: file does not start with RIFF id
+2026-05-16 21:17:51,092 | ERROR    | aura:transcribe:44 | Transcription failed: file does not start with RIFF id
+2026-05-16 21:17:51,099 | ERROR    | aura:transcribe:44 | Transcription failed: file does not start with RIFF id
+2026-05-16 21:25:51,927 | INFO     | aura:transcribe:41 | Transcribed:  Do you want to eat?
+2026-05-16 21:25:52,123 | INFO     | aura:process_text_command:55 | Processing command [e24b5d1cc05e491e]: open cjrome
+2026-05-16 21:25:52,124 | INFO     | aura:resolve:42 | Resolving intent: open cjrome
+2026-05-16 21:25:52,127 | INFO     | aura:parse:85 | Parsing command: open cjrome
+2026-05-16 21:25:52,156 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=cjrome, risk=0.10
+2026-05-16 21:25:52,156 | INFO     | aura:create_plan:13 | Creating execution plan for command: e24b5d1cc05e491e
+2026-05-16 21:25:52,157 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 21:25:52,194 | INFO     | aura:_execute_step:187 | Executing step: open target=cjrome
+2026-05-16 21:25:52,195 | INFO     | aura:launch_app:24 | Launching app: cjrome
+2026-05-16 21:25:54,020 | INFO     | aura:speak:34 | Speaking: ✓ open cjrome
+2026-05-16 21:25:55,247 | ERROR    | aura:speak:45 | TTS failed: No module named 'pyttsx3'
+2026-05-16 21:26:04,710 | INFO     | aura:process_text_command:55 | Processing command [0609ee3bf61249f9]: open cmd
+2026-05-16 21:26:04,712 | INFO     | aura:resolve:42 | Resolving intent: open cmd
+2026-05-16 21:26:04,713 | INFO     | aura:parse:85 | Parsing command: open cmd
+2026-05-16 21:26:04,716 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=terminal, risk=0.10
+2026-05-16 21:26:04,717 | INFO     | aura:create_plan:13 | Creating execution plan for command: 0609ee3bf61249f9
+2026-05-16 21:26:04,719 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 21:26:04,761 | INFO     | aura:_execute_step:187 | Executing step: open target=terminal
+2026-05-16 21:26:04,761 | INFO     | aura:launch_app:24 | Launching app: terminal
+2026-05-16 21:26:06,494 | INFO     | aura:speak:34 | Speaking: ✓ open terminal
+2026-05-16 21:26:06,504 | ERROR    | aura:speak:45 | TTS failed: No module named 'pyttsx3'
+2026-05-16 21:26:17,239 | INFO     | aura:process_text_command:55 | Processing command [f79ffa87bcdf4912]: open google
+2026-05-16 21:26:17,239 | INFO     | aura:resolve:42 | Resolving intent: open google
+2026-05-16 21:26:17,240 | INFO     | aura:parse:85 | Parsing command: open google
+2026-05-16 21:26:17,240 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=google, risk=0.10
+2026-05-16 21:26:17,241 | INFO     | aura:create_plan:13 | Creating execution plan for command: f79ffa87bcdf4912
+2026-05-16 21:26:17,241 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 21:26:17,279 | INFO     | aura:_execute_step:187 | Executing step: open target=google
+2026-05-16 21:26:17,282 | INFO     | aura:launch_app:24 | Launching app: google
+2026-05-16 21:26:18,983 | INFO     | aura:speak:34 | Speaking: ✓ open google
+2026-05-16 21:26:18,992 | ERROR    | aura:speak:45 | TTS failed: No module named 'pyttsx3'
+2026-05-16 21:26:38,047 | INFO     | aura:process_text_command:55 | Processing command [a7ee140add01426a]: open whatsapp
+2026-05-16 21:26:38,048 | INFO     | aura:resolve:42 | Resolving intent: open whatsapp
+2026-05-16 21:26:38,050 | INFO     | aura:parse:85 | Parsing command: open whatsapp
+2026-05-16 21:26:38,052 | INFO     | aura:resolve:71 | Resolved intention: action=open, target=whatsapp, risk=0.10
+2026-05-16 21:26:38,053 | INFO     | aura:create_plan:13 | Creating execution plan for command: a7ee140add01426a
+2026-05-16 21:26:38,053 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 21:26:38,098 | INFO     | aura:_execute_step:187 | Executing step: open target=whatsapp
+2026-05-16 21:26:38,098 | INFO     | aura:launch_app:24 | Launching app: whatsapp
+2026-05-16 21:26:39,890 | INFO     | aura:speak:34 | Speaking: ✓ open whatsapp
+2026-05-16 21:26:39,899 | ERROR    | aura:speak:45 | TTS failed: No module named 'pyttsx3'
+2026-05-16 21:28:00,609 | INFO     | aura:transcribe:41 | Transcribed:  I'm sorry.  I'm sorry.  I'm sorry.  I'm sorry.
+2026-05-16 21:28:00,665 | INFO     | aura:process_text_command:55 | Processing command [3993041bbbb8488c]: I'm sorry.  I'm sorry.  I'm sorry.  I'm sorry.
+2026-05-16 21:28:00,665 | INFO     | aura:resolve:42 | Resolving intent: I'm sorry.  I'm sorry.  I'm sorry.  I'm sorry.
+2026-05-16 21:28:00,666 | INFO     | aura:parse:85 | Parsing command: i'm sorry.  i'm sorry.  i'm sorry.  i'm sorry
+2026-05-16 21:28:01,080 | ERROR    | aura:chat_completion:65 | Groq auth failed — invalid API key
+2026-05-16 21:28:01,081 | ERROR    | aura:chat_completion:92 | Groq request failed: Invalid Groq API key. Get one at https://console.groq.com/keys
+2026-05-16 21:28:01,081 | ERROR    | aura:_resolve_with_llm:92 | LLM intent resolution failed: Invalid Groq API key. Get one at https://console.groq.com/keys
+2026-05-16 21:28:01,082 | INFO     | aura:resolve:71 | Resolved intention: action=unknown, target=m sorry, risk=0.10
+2026-05-16 21:28:01,082 | INFO     | aura:create_plan:13 | Creating execution plan for command: 3993041bbbb8488c
+2026-05-16 21:28:01,083 | INFO     | aura:create_plan:25 | Plan created: 1 steps, risk=low
+2026-05-16 21:28:01,124 | INFO     | aura:_execute_step:187 | Executing step: unknown_command target=m sorry
+2026-05-16 21:28:01,187 | INFO     | aura:speak:34 | Speaking: Failed: unknown_command - Unknown action: unknown_command
+2026-05-16 21:28:01,192 | ERROR    | aura:speak:45 | TTS failed: No module named 'pyttsx3'
